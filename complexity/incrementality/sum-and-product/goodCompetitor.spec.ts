@@ -15,7 +15,6 @@ const numOfGoodCompetitors = (points: number[][]): number => {
     let maxCSPts = 0;
     let count = 0;
 
-    console.log(points)
 
     for(let i = 0; i < points.length; i++) {
         if(points[i][1] >= maxCSPts) {
